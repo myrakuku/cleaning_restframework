@@ -162,15 +162,16 @@ export default function Apply() {
           <h2 className="text-xl font-light text-gray-700 mb-6">聯絡我們</h2>
 
           <div className="space-y-2 text-gray-600 font-light mb-8">
-            <p>寶保清潔工程公司</p>
-            <p>Popo Cleaning Engineering Company</p>
-            <p>九龍長沙灣副食品批發市場A30號2樓全層</p>
-            <p>6926 1439</p>
-            <p>popocec2024@gmail.com</p>
+            <p>寶保清潔工程有限公司</p>
+            <p>BAOBAO CLEANING ENGINEERING CO., LTD</p>
+            <p>Address: Room A6, 11th Floor, Block A, Po Yip Building, 62-70 Texaco Road, Tsuen Wan, New Territories, Hong Kong.</p>
+            <p>Email: popocec2024@gmail.com</p>
+            <p>WhatsApp: 6588 6370</p>
+            <p>24小時營業</p>
           </div>
 
           <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3690.7308240762004!2d114.14825137549599!3d22.326017641962434!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x340400aeda4aa7eb%3A0x1807925e945db0f9!2z6ZW35rKZ54Gj5Ymv6aOf5ZOB5om555m85biC5aC0!5e0!3m2!1szh-TW!2shk!4v1787132120459!5m2!1szh-TW!2shk"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d893.3561462990679!2d114.12019406044507!3d22.36781721720615!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3403f89342a31c1f%3A0x1d6779f90a1866aa!2sNew%20Territories%2C%20Tsuen%20Wan%20New%20Town%2C%20Texaco%20Rd%2C%2062-70%E8%99%9F%2C%20Po%20Yip%20Building%2C%20TOWER%20B!5e0!3m2!1sen!2shk!4v1787907493363!5m2!1sen!2shk" 
             width="100%"
             height="320"
             style={{ border: 0 }}

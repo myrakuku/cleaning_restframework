@@ -50,9 +50,9 @@ export default function PublicNavbar() {
             <NavLink to="/service" className={navLinkClass} style={({ isActive }) => isActive ? { borderColor: PRIMARY_GREEN } : {}}>
               服務項目
             </NavLink>
-            <NavLink to="/case" className={navLinkClass} style={({ isActive }) => isActive ? { borderColor: PRIMARY_GREEN } : {}}>
+            {/* <NavLink to="/case" className={navLinkClass} style={({ isActive }) => isActive ? { borderColor: PRIMARY_GREEN } : {}}>
               案例展示
-            </NavLink>
+            </NavLink> */}
             <NavLink to="/about" className={navLinkClass} style={({ isActive }) => isActive ? { borderColor: PRIMARY_GREEN } : {}}>
               關於我們
             </NavLink>
@@ -125,14 +125,14 @@ export default function PublicNavbar() {
 
       {/* 右下角固定 Whatsapp 浮鈕，永遠在螢幕右下角 */}
       <Link
-        to="https://wa.me/你的whatsapp號碼"
+        to="/apply"
         target="_blank"
         rel="noopener noreferrer"
         className="fixed bottom-6 right-6 z-40 flex items-center gap-2 rounded-full bg-white px-5 py-3 shadow-lg hover:shadow-xl transition-shadow"
         style={{ fontFamily: "'Inter', sans-serif" }}
       >
         <span className="text-xl" style={{ color: PRIMARY_GREEN }}>💬</span>
-        <span className="text-sm font-light" style={{ color: PRIMARY_GREEN }}>歡迎Whatsapp 聯絡我們</span>
+        <span className="text-sm font-light" style={{ color: PRIMARY_GREEN }}>歡迎填寫表格，我們會盡快聯絡您</span>
       </Link>
     </>
   )

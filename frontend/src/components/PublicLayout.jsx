@@ -9,7 +9,7 @@ export default function PublicLayout() {
         <Outlet />
       </main>
       <footer className="border-t border-gray-200 bg-white py-4 text-center text-xs text-gray-400">
-        © {new Date().getFullYear()} Popo Cleaning Engineering Company
+        © {new Date().getFullYear()} BAOBAO CLEANING ENGINEERING CO., LTD
       </footer>
     </div>
   )
